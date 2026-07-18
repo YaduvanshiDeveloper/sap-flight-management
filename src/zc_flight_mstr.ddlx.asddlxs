@@ -1,0 +1,175 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'FlightNo'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'AirlineID'
+annotate view ZC_FLIGHT_MSTR with
+{
+  @EndUserText.label: 'FlightID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'FlightID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'FlightID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  FlightID;
+  
+  @EndUserText.label: 'FlightNo'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'FlightNo'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'FlightNo'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  FlightNo;
+  
+  @UI.identification: [ {
+    position: 30 
+  } ]
+  @UI.lineItem: [ {
+    position: 30 
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  AirlineID;
+  
+  @UI.identification: [ {
+    position: 40 
+  } ]
+  @UI.lineItem: [ {
+    position: 40 
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  SourceAirport;
+  
+  @UI.identification: [ {
+    position: 50 
+  } ]
+  @UI.lineItem: [ {
+    position: 50 
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  DestAirport;
+  
+  @EndUserText.label: 'DepartureDate'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'DepartureDate'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'DepartureDate'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  DepartureDate;
+  
+  @EndUserText.label: 'DepartureTime'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'DepartureTime'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'DepartureTime'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  DepartureTime;
+  
+  @EndUserText.label: 'ArrivalTime'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'ArrivalTime'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'ArrivalTime'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  ArrivalTime;
+  
+  @EndUserText.label: 'Price'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Price'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Price'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Price;
+  
+  @EndUserText.label: 'Currency'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Currency'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Currency'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Currency;
+  
+  @EndUserText.label: 'Status'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Status'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Status'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Status;
+  
+  @EndUserText.label: 'Created By'
+
+  CreatedBy;
+  
+  @EndUserText.label: 'Created At'
+  CreatedAt;
+  
+  @EndUserText.label: 'Last Changed By'
+  LastChangedBy;
+  
+  @EndUserText.label: 'Last Changed At'
+  LastChangedAt;
+  
+  @EndUserText.label: 'Local Last Changed At'
+  LocalLastChangedAt;
+}

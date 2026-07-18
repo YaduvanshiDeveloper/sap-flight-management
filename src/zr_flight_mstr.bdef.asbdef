@@ -1,0 +1,64 @@
+managed implementation in class ZBP_R_FLIGHT_MSTR unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_FLIGHT_MSTR alias ZrFlightMstr
+persistent table ZFLIGHT_MSTR
+extensible
+draft table ZFLIGHT_MSTR_D
+etag master LastChangedAt
+lock master total etag LocalLastChangedAt
+authorization master( global )
+{
+  field ( readonly )
+   FlightID,
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt,
+   Status;
+
+  field ( numbering : managed )
+   FlightID;
+
+
+  create;
+  update;
+  delete;
+  determination setInitialStatus
+  on save { create; }
+
+  validation validatePrice
+  on save { create; update; }
+
+  validation validateAirports
+  on save { create; update; }
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZFLIGHT_MSTR corresponding extensible
+  {
+    FlightID = FLIGHT_ID;
+    FlightNo = FLIGHT_NO;
+    AirlineID = AIRLINE_ID;
+    SourceAirport = SOURCE_AIRPORT;
+    DestAirport = DEST_AIRPORT;
+    DepartureDate = DEPARTURE_DATE;
+    DepartureTime = DEPARTURE_TIME;
+    ArrivalTime = ARRIVAL_TIME;
+    Price = PRICE;
+    Currency = CURRENCY;
+    Status = STATUS;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

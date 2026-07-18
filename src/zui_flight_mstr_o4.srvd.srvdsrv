@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_FLIGHT_MSTR'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_FLIGHT_MSTR'
+  }
+}
+define service ZUI_FLIGHT_MSTR_O4 provider contracts odata_v4_ui {
+  expose ZC_FLIGHT_MSTR;
+}
