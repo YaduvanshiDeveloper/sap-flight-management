@@ -1,47 +1,103 @@
 # SAP Flight Management System
 
-## Overview
+A modern SAP RAP (RESTful ABAP Programming Model) application developed using **SAP ABAP Cloud** following **SAP Clean Core** principles.
 
-The SAP Flight Management System is an enterprise application developed using SAP ABAP Cloud following SAP Clean Core principles.
-
-This project demonstrates hands-on implementation of Object-Oriented ABAP, Open SQL, CDS View Entities, RAP (RESTful ABAP Programming Model), OData V4, and SAP Fiori Elements.
-
-The application is designed to manage flight-related business data using modern SAP development standards and best practices.
+This project demonstrates end-to-end development of a Flight Management application using CDS View Entities, Behavior Definitions, OData V4, and SAP Fiori Elements.
 
 ---
 
-## Key Features
+# Overview
 
-- Flight Management
-- Flight Booking Management
-- CRUD Operations
-- RAP Business Object
-- CDS View Entities
-- Behavior Definitions
+The SAP Flight Management System is built to manage flight information using the latest SAP ABAP Cloud development model.
+
+The project covers the complete RAP development flow, including:
+
+- Database Table
+- CDS View Entity
+- Projection View
+- Metadata Extension
+- Behavior Definition
 - Behavior Implementation
-- OData V4 Service
-- Fiori Elements UI
 - Service Definition
 - Service Binding
-- Open SQL
-- Object-Oriented ABAP
-- Exception Handling
-- CDS Access Control
-- ABAP Dictionary Objects
-- Internal Table Types
-- SAP Clean Core Principles
+- Fiori Elements Application
+- RAP Determinations
+- RAP Validations
 
 ---
 
-## Technologies Used
+# Features
+
+- Flight Management
+- CRUD Operations
+- Draft Enabled RAP Application
+- Automatic Flight Status Determination
+- Price Validation
+- Source and Destination Airport Validation
+- OData V4 Service
+- SAP Fiori Elements UI
+- Clean Core Development
+- Object-Oriented ABAP
+- Open SQL
+- ABAP Dictionary Objects
+
+---
+
+# Business Rules
+
+### Automatic Status Determination
+
+When a new flight is created, the application automatically sets:
+
+```text
+Status = Scheduled
+```
+
+using a RAP Determination.
+
+---
+
+### Price Validation
+
+The application prevents saving a flight when:
+
+```text
+Price <= 0
+```
+
+Error Message:
+
+```text
+Price must be greater than zero
+```
+
+---
+
+### Airport Validation
+
+The application prevents saving a flight when:
+
+```text
+Source Airport = Destination Airport
+```
+
+Error Message:
+
+```text
+Source and Destination Airport cannot be the same
+```
+
+---
+
+# Technologies Used
 
 - SAP ABAP Cloud
 - SAP RAP (RESTful ABAP Programming Model)
-- Object-Oriented ABAP
 - CDS View Entities
+- Object-Oriented ABAP
 - Open SQL
+- SAP Fiori Elements
 - OData V4
-- Fiori Elements
 - Eclipse ADT
 - SAP BTP ABAP Environment
 - Git
@@ -50,89 +106,119 @@ The application is designed to manage flight-related business data using modern 
 
 ---
 
-## Project Components
+# RAP Components
 
-- Database Tables
-- CDS View Entities
-- Metadata Extensions
-- Behavior Definitions
-- Behavior Implementation Classes
-- RAP Business Objects
+- Database Table
+- Root CDS View Entity
+- Projection CDS View
+- Metadata Extension
+- Behavior Definition
+- Behavior Implementation
 - Service Definition
 - Service Binding
-- OData V4 Services
-- Authorization Checks
-- Exception Classes
-- ABAP Dictionary Objects
+- OData V4 Service
+- Draft Handling
 
 ---
 
-## Skills Demonstrated
+# Skills Demonstrated
 
 - SAP ABAP Cloud Development
-- RESTful ABAP Programming Model (RAP)
-- Object-Oriented Programming
+- RAP Managed Business Objects
 - CDS Data Modeling
+- RAP Determinations
+- RAP Validations
+- Draft Handling
 - OData V4 Service Development
-- Fiori Elements
-- SAP Clean Core Development
+- SAP Fiori Elements
 - Open SQL
-- Performance-Oriented Development
-- Exception Handling
+- Object-Oriented ABAP
 - Git Version Control using abapGit
 
 ---
 
-## Development Environment
+# Development Environment
 
-- SAP BTP ABAP Environment
+- SAP BTP ABAP Trial Environment
 - Eclipse ADT
 - GitHub
 - abapGit
 
 ---
 
-## Repository Structure
+# Repository Structure
 
 ```text
 src
-├── Database Tables
+├── Database Table
 ├── CDS View Entities
-├── Metadata Extensions
-├── Behavior Definitions
+├── Projection View
+├── Metadata Extension
+├── Behavior Definition
 ├── Behavior Implementation
-├── RAP Business Objects
 ├── Service Definition
 ├── Service Binding
-├── OData V4 Services
-├── Classes
-└── ABAP Dictionary Objects
+├── OData V4 Service
+└── Classes
 ```
 
 ---
 
-## Author
+# Project Workflow
+
+```text
+Database Table
+        │
+        ▼
+Root CDS View Entity
+        │
+        ▼
+Projection View
+        │
+        ▼
+Behavior Definition
+        │
+        ▼
+Behavior Implementation
+        │
+        ▼
+Service Definition
+        │
+        ▼
+Service Binding
+        │
+        ▼
+SAP Fiori Elements UI
+```
+
+---
+
+# Author
 
 **Aman Yadav**
 
 SAP Certified Associate – Back-End Developer – ABAP Cloud
 
-### GitHub
+---
+
+# GitHub
 
 https://github.com/YaduvanshiDeveloper
 
-### LinkedIn
+---
+
+# LinkedIn
 
 https://www.linkedin.com/in/aman721663
 
 ---
 
-## Repository
+# Repository
 
 https://github.com/YaduvanshiDeveloper/sap-flight-management
 
 ---
 
-## License
+# License
 
-This project is intended for learning, portfolio demonstration, and technical showcase purposes.
+This project is created for learning, portfolio, and interview demonstration purposes.
